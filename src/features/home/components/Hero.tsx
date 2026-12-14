@@ -38,10 +38,7 @@ export function Hero() {
         <div className={styles.media}>
           <PetalMark className={styles.bgMark} />
           <div className={styles.arch}>
-            <Photo photo={photos.rostoMaos} sizes="(min-width: 900px) 34vw, 78vw" priority position="50% 30%" />
-          </div>
-          <div className={styles.round}>
-            <Photo photo={photos.brincos} sizes="(min-width: 900px) 14vw, 34vw" position="50% 35%" />
+            <Photo photo={photos.doutoraJaleco} sizes="(min-width: 900px) 34vw, 78vw" priority position="50% 20%" />
           </div>
           <p className={styles.badge}>
             <span>{business.cro.value}</span>

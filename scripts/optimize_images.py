@@ -2,7 +2,7 @@
 
 Usage (from the project root): python scripts/optimize_images.py
 Needs Pillow. Writes public/img/<name>-<width>.webp for every width in WIDTHS,
-plus public/og.jpg. Sources are low-resolution crops of Instagram posts (about 400-700 px), so
+plus public/og.jpg. Sources are low-resolution (about 400-700 px), so
 larger widths are upscaled with Lanczos and a light unsharp mask; replace the
 files in source-images/ with licensed originals and re-run for full quality.
 """
@@ -33,9 +33,9 @@ def main() -> None:
             variant(img, width).save(OUT / f"{source.stem}-{width}.webp", "WEBP", quality=QUALITY, method=6)
         print(f"{source.stem}: {img.width}x{img.height}")
 
-    hero = Image.open(SRC / "espelho.png").convert("RGB")
+    hero = Image.open(SRC / "doutora-jaleco.png").convert("RGB")
     og = variant(hero, 1200)
-    top = (og.height - 630) // 2
+    top = round(og.height * 0.08)
     og.crop((0, top, 1200, top + 630)).save(ROOT / "public" / "og.jpg", "JPEG", quality=82, optimize=True)
 
 

@@ -12,7 +12,7 @@ export function About() {
       <div className={`container ${styles.grid}`}>
         <div className={styles.photoWrap}>
           <div className={styles.photo}>
-            <Photo photo={photos.doutora} sizes="(min-width: 900px) 34vw, 86vw" position="50% 30%" />
+            <Photo photo={photos.doutora} sizes="(min-width: 900px) 34vw, 86vw" position="50% 25%" />
           </div>
           <span className={styles.signature} aria-hidden="true">
             Simoni Rosa

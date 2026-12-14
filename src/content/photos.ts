@@ -1,8 +1,8 @@
 /**
- * Recortes dos posts do Instagram @drasimonirosa enviados pelo Guga, sem o
- * texto das artes, convertidos em WebP por scripts/optimize_images.py.
- * Só "doutora" é foto da própria Dra. Simoni; as outras parecem imagens de
- * banco usadas nas artes. Uso só nesta prévia: ver ASSETS.md.
+ * Fotos enviadas pelo Guga, convertidas em WebP por scripts/optimize_images.py.
+ * "doutoraJaleco" e "doutora" são fotos da própria Dra. Simoni; as outras são
+ * recortes das artes do Instagram e parecem imagens de banco. Uso só nesta
+ * prévia: ver ASSETS.md.
  */
 export interface Photo {
   src: string;
@@ -14,9 +14,13 @@ export interface Photo {
 const photo = (src: string, alt: string, width: number, height: number): Photo => ({ src, alt, width, height });
 
 export const photos = {
-  doutora: photo("doutora", "Dra. Simoni Rosa sorrindo, de blusa verde, no consultório", 365, 445),
-  rostoMaos: photo("rosto-maos", "Mulher de cabelos castanhos com as mãos no rosto, olhar sereno", 432, 478),
-  brincos: photo("brincos", "Retrato de mulher com maquiagem suave e brincos de cristal", 412, 500),
+  doutoraJaleco: photo(
+    "doutora-jaleco",
+    "Dra. Simoni Rosa de jaleco branco, sorrindo, na recepção do consultório",
+    480,
+    598,
+  ),
+  doutora: photo("doutora-notebook", "Dra. Simoni Rosa de blusa verde, segurando um notebook no consultório", 485, 599),
   espelho: photo("espelho", "Mulher de perfil olhando o próprio nariz em um espelho de mão", 690, 405),
   perfil: photo("perfil", "Perfil de mulher loira com cabelos ondulados", 530, 470),
   sorrisoMaduro: photo("sorriso-maduro", "Mulher madura sorrindo, com a mão no pescoço", 687, 515),

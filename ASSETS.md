@@ -2,21 +2,20 @@
 
 ## Photos — need her OK (and licences) before any public use
 
-All photos are crops of Instagram posts from @drasimonirosa, sent by Heroic
-Spirits for this demo, with the text of the arts cut out. They are **not
-licensed** for use outside a private preview, and they are low resolution
-(about 400–700 px wide).
+All photos were sent by Heroic Spirits for this demo: two portraits of her
+and crops of Instagram posts from @drasimonirosa with the text of the arts cut
+out. They are **not licensed** for use outside a private preview, and they are
+low resolution (about 400–700 px wide).
 
 | File in `public/img` | Subject | Origin |
 | --- | --- | --- |
-| doutora | Dra. Simoni Rosa, portrait | Her presentation post (the only photo of her). Contrast lifted because the art had a white veil over it |
-| rosto-maos | Woman with hands on her face | "Harmonização facial e do sorriso, em Torres" art; looks like a stock image |
-| brincos | Woman with crystal earrings | "Narizinho delicado" story; looks like a stock image |
+| doutora-jaleco | Dra. Simoni Rosa in a white coat at a reception desk (hero) | Portrait sent by Guga. The clinic sign on the wall behind her was painted over with the wall colour, so no third-party brand shows |
+| doutora-notebook | Dra. Simoni Rosa in green, holding a laptop (A doutora) | Portrait sent by Guga |
 | espelho | Woman checking her nose in a hand mirror | "Teu narizinho esculpido" art; looks like a stock image |
 | perfil | Blonde woman in profile | Rinomodelação carousel cover; looks like a stock image |
 | sorriso-maduro | Mature woman smiling | "Harmonização facial é transformação" art; looks like a stock image |
 | labios | Woman with red lipstick laughing | "Sorriso e lábios impecáveis" art; looks like a stock image |
-| og.jpg | Social preview built from espelho | Derived from the above |
+| og.jpg | Social preview built from doutora-jaleco | Derived from the above |
 
 The stock-looking photos are used as mood pictures only, never as patients or
 results. If she licensed them from a stock site, the licence usually covers her

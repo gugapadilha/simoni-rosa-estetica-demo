@@ -11,7 +11,7 @@
 
 .photo {
   position: relative;
-  aspect-ratio: 365 / 445;
+  aspect-ratio: 485 / 599;
   border-radius: var(--radius-lg) var(--radius-lg) 999px 999px;
   overflow: hidden;
   background: var(--c-mist);

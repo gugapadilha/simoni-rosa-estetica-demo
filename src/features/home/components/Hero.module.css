@@ -74,25 +74,13 @@
 
 .arch {
   position: relative;
-  aspect-ratio: 432 / 478;
+  aspect-ratio: 480 / 598;
   border-radius: 999px 999px var(--radius-lg) var(--radius-lg);
   overflow: hidden;
   background: var(--c-mist);
   box-shadow: var(--shadow);
 }
 
-.round {
-  position: absolute;
-  left: 0;
-  bottom: var(--s-4);
-  width: 38%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  overflow: hidden;
-  border: 6px solid var(--c-bg);
-  background: var(--c-mist);
-  box-shadow: var(--shadow);
-}
 
 .badge {
   position: absolute;
