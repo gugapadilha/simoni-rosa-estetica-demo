@@ -1,0 +1,129 @@
+.section {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, var(--c-bg-2) 0%, var(--c-mist) 100%);
+}
+
+/* Vertical word along the edge, like the "RINOMODELAÇÃO" on her carousel. */
+.vertical {
+  display: none;
+}
+
+.grid {
+  display: grid;
+  gap: var(--s-7);
+}
+
+.head {
+  display: grid;
+  gap: var(--s-4);
+  align-content: start;
+}
+
+.head :global(.kicker) {
+  margin-bottom: 0;
+}
+
+.title {
+  font-size: var(--step-3);
+  max-width: 16ch;
+}
+
+.title em {
+  display: block;
+}
+
+.photo {
+  position: relative;
+  aspect-ratio: 690 / 405;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--c-mist);
+  box-shadow: var(--shadow);
+}
+
+.points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: var(--s-4);
+}
+
+.points li {
+  position: relative;
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-5);
+  border-radius: var(--radius-md);
+  background: var(--c-card);
+  border: 1px solid var(--c-line);
+}
+
+.points h3 {
+  font-size: var(--step-2);
+}
+
+.points p {
+  color: var(--c-ink-soft);
+}
+
+.number {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--c-orchid);
+}
+
+.footer {
+  display: grid;
+  gap: var(--s-4);
+  justify-items: start;
+}
+
+.footer p {
+  max-width: 62ch;
+}
+
+@media (min-width: 720px) {
+  .points {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    column-gap: clamp(40px, 6vw, 96px);
+  }
+
+  .points,
+  .footer {
+    grid-column: 1 / -1;
+  }
+
+  .footer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1280px) {
+  .vertical {
+    display: block;
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%) rotate(180deg);
+    writing-mode: vertical-rl;
+    font-family: var(--font-serif);
+    font-size: 3.6rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--c-lilac);
+    opacity: 0.75;
+    pointer-events: none;
+  }
+}

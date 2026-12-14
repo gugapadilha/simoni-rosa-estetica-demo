@@ -123,4 +123,3 @@ project, which proxies this path to the demo project.
   (needs Pillow).
 - Logo: `src/components/ui/PetalMark.tsx` and `public/icon.svg` are stand-ins;
   replace them with her SVG.
-# simoni-rosa-estetica-demo

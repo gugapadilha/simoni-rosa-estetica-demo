@@ -1,0 +1,131 @@
+.hero {
+  overflow: hidden;
+}
+
+.grid {
+  display: grid;
+  gap: var(--s-8);
+  padding-block: clamp(40px, 7vw, 96px) clamp(64px, 8vw, 112px);
+}
+
+.copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--s-5);
+}
+
+.copy > :global(.kicker) {
+  margin-bottom: calc(-1 * var(--s-2));
+}
+
+.title {
+  font-size: var(--step-4);
+  font-weight: 400;
+  max-width: 11ch;
+}
+
+.lead {
+  font-size: var(--step-1);
+  color: var(--c-ink-soft);
+  max-width: 46ch;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+
+.highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-2);
+  list-style: none;
+  margin: var(--s-2) 0 0;
+  padding: 0;
+}
+
+.highlights li {
+  padding: 6px 14px;
+  border: 1px solid var(--c-line);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c-card) 60%, transparent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--c-ink-soft);
+}
+
+.media {
+  position: relative;
+  width: min(100%, 460px);
+  margin-inline: auto;
+  padding: 0 0 var(--s-7) var(--s-6);
+}
+
+.bgMark {
+  position: absolute;
+  width: 78%;
+  right: -18%;
+  top: -8%;
+  color: var(--c-lilac);
+  opacity: 0.7;
+}
+
+.arch {
+  position: relative;
+  aspect-ratio: 432 / 478;
+  border-radius: 999px 999px var(--radius-lg) var(--radius-lg);
+  overflow: hidden;
+  background: var(--c-mist);
+  box-shadow: var(--shadow);
+}
+
+.round {
+  position: absolute;
+  left: 0;
+  bottom: var(--s-4);
+  width: 38%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 6px solid var(--c-bg);
+  background: var(--c-mist);
+  box-shadow: var(--shadow);
+}
+
+.badge {
+  position: absolute;
+  right: -4px;
+  bottom: var(--s-2);
+  display: grid;
+  gap: 2px;
+  padding: 12px 18px;
+  border-radius: var(--radius-md);
+  background: var(--c-card);
+  box-shadow: var(--shadow);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--c-ink-soft);
+}
+
+.badge span {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--c-plum-text);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    align-items: center;
+    gap: clamp(40px, 6vw, 96px);
+  }
+
+  .media {
+    width: 100%;
+    max-width: 480px;
+    margin-inline: auto 0;
+  }
+}

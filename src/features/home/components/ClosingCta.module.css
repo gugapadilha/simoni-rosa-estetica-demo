@@ -1,0 +1,81 @@
+.band {
+  position: relative;
+  overflow: hidden;
+  padding-block: clamp(64px, 9vw, 120px);
+  background:
+    radial-gradient(120% 140% at 100% 0%, #8d3b8f 0%, transparent 55%),
+    linear-gradient(135deg, #4a1450 0%, #6e2370 60%, #7d2d80 100%);
+  color: var(--c-on-night);
+}
+
+:global([data-theme="dark"]) .band {
+  background:
+    radial-gradient(120% 140% at 100% 0%, #5a2160 0%, transparent 55%),
+    linear-gradient(135deg, #24092a 0%, #3d1242 60%, #4a1850 100%);
+}
+
+.band :global(.kicker) {
+  color: #ead3ea;
+}
+
+.band :focus-visible {
+  outline-color: #f3d9a4;
+}
+
+.mark {
+  position: absolute;
+  width: min(70vw, 560px);
+  left: -12%;
+  bottom: -40%;
+  color: rgb(255 255 255 / 0.08);
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  gap: var(--s-7);
+}
+
+.copy {
+  display: grid;
+  gap: var(--s-4);
+  justify-items: start;
+}
+
+.copy :global(.kicker) {
+  margin-bottom: 0;
+}
+
+.title {
+  font-size: var(--step-3);
+  max-width: 16ch;
+}
+
+.title em {
+  color: #f0c9f1;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-2);
+}
+
+.photo {
+  position: relative;
+  width: min(100%, 360px);
+  aspect-ratio: 530 / 470;
+  margin-inline: auto;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 0.25);
+  box-shadow: 0 0 0 10px rgb(255 255 255 / 0.06);
+}
+
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+    align-items: center;
+  }
+}
